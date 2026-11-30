@@ -20,6 +20,8 @@ Originals are never touched. Existing outputs are skipped unless you pass `--ove
 ## Options
 | Option | What it does |
 | --- | --- |
+| `-o`, `--output` | Output folder. Defaults to a `bw/` folder inside the input folder. |
+| `--overwrite` | Replace files already in the output folder. Without it, existing outputs are skipped. Use it to redo a roll with different settings. Originals are never overwritten either way. |
 | `--mode luminance` (default) | Weighted luminance computed in linear light. Keeps the brightness you see in the original. |
 | `--mode green` | Uses only the green channel. Often the sharpest, least grainy channel on scanners. Worth trying. |
 | `--mode average` | Plain average of R, G and B. |
